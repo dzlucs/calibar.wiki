@@ -14,22 +14,20 @@ O objetivo é criar um app específico para pedido de drinks, que não é algo q
 
 O sistema contará, inicialmente, com:
 
-login para administradores
-para receber pedidos;
-cadastrar drinks;
-visualizar usuários;
-visualizar métricas importantes;
-login para usuários;
-procurar por drinks;
-fazer pedidos;
-fazer pagamentos;
-visualização das etapas do pedido (pedido feito, pedido lido, pedido saiu para entrega, pedido entregue, avalie seu pedido).
+**Login para administradores:**
+* para receber pedidos;
+* cadastrar drinks;
+* visualizar usuários;
+* visualizar métricas importantes;
+
+**Login para usuários:**
+* procurar por drinks;
+* fazer pedidos;
+* fazer pagamentos;
+* visualização das etapas do pedido (pedido feito, pedido lido, pedido saiu para entrega, pedido entregue, avalie seu pedido).
 
 
 # Impacto Esperado
-
-Discuta os benefícios que o sistema trará para os usuários e para a organização
- ou comunidade onde ele será aplicado. Como ele impactará o dia a dia das pessoas envolvidas?
 
 Apps de entrega são voltados para facilidade de encontrar determinadas coisas e na conveniência de se realizar esse pedido no próprio celular e recebê-lo em casa. O CaliBar procura impactar positivamente a vida das pessoas proporcionando uma experiência diferente de se ter a oportunidade de realizar pedidos de drinks específicos.
 
