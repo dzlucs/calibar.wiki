@@ -1,1 +1,10 @@
-Welcome to the calibar wiki!
+**1.** [Descrição](https://github.com/dzlucs/calibar/wiki/2.-Descri%C3%A7%C3%A3o)    
+**2.** [Diagramas de Atividades](https://github.com/dzlucs/calibar/wiki/2.-Diagrama-de-Atividades)    
+**3.** [Banco de Dados](https://github.com/dzlucs/calibar/wiki/3.-Banco-de-Dados)    
+**4.** [Autenticação e Área Restrita](https://github.com/dzlucs/calibar/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-restrita)    
+**5.** [CRUD](https://github.com/dzlucs/calibar/wiki/4.2.-CRUD)    
+**6.** [Relação 1xN](https://github.com/dzlucs/calibar/wiki/4.3.1.-Rela%C3%A7%C3%A3o-1xN)    
+**7.** [Relação NxN](https://github.com/dzlucs/calibar/wiki/4.3.2.-Rela%C3%A7%C3%A3o-NxN)    
+**8.** [Upload de Imagem](https://github.com/dzlucs/calibar/wiki/4.4.-Upload-de-Imagem)    
+**9.** [Requisição Ajax](https://github.com/dzlucs/calibar/wiki/4.5.-Requisi%C3%A7%C3%A3o-AJAX)    
+**10.** [Mantenedor](https://github.com/dzlucs/calibar/wiki/5.-Mantenedor)    
