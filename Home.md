@@ -7,4 +7,4 @@
 **7.** [Relação NxN](https://github.com/dzlucs/calibar/wiki/7.-Rela%C3%A7%C3%A3o-NxN)    
 **8.** [Upload de Imagem](https://github.com/dzlucs/calibar/wiki/8.-Upload-de-Imagem)    
 **9.** [Requisição Ajax](https://github.com/dzlucs/calibar/wiki/9.-Requisi%C3%A7%C3%A3o-AJAX)    
-**10.** [Mantenedor](https://github.com/dzlucs/calibar/wiki/9.1.-Mantenedor)    
+**10.** [Mantenedores](https://github.com/dzlucs/calibar/wiki/9.1.-Mantenedor)    
