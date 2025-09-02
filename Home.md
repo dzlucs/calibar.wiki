@@ -1,3 +1,27 @@
+## 💡 Tema do Sistema
+
+O projeto objetiva criar um app específico para pedido de drinks prontos. Sim, existe o Zé Delivery, por exemplo, que entrega diversos tipos de bebidas, alcoólicas ou não - já prontas -, mas drinks não. Esse app é uma nova proposta para maiores de idade e que tenham interesse em drinks, é um nicho/público alvo bem específico.
+
+## 📱 Descrição do Sistema
+
+O sistema contará, inicialmente, com:
+
+Login para administradores:
+
+    para receber pedidos;
+    cadastrar drinks;
+    visualizar usuários;
+    visualizar métricas importantes;
+
+Login para usuários:
+
+    procurar por drinks;
+    fazer pedidos;
+    fazer pagamentos;
+    visualização das etapas do pedido (pedido feito, pedido lido, pedido saiu para entrega, pedido entregue, avalie seu pedido).
+
+# Estrutura do Projeto
+
 **1.** [Descrição](https://github.com/dzlucs/calibar/wiki/1.-Descri%C3%A7%C3%A3o)    
 **2.** [Diagramas de Atividades](https://github.com/dzlucs/calibar/wiki/2.-Diagrama-de-Atividades)    
 **3.** [Banco de Dados](https://github.com/dzlucs/calibar/wiki/3.-Banco-de-Dados)    
