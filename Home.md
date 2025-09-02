@@ -20,7 +20,7 @@ Login para usuários:
     fazer pagamentos;
     visualização das etapas do pedido (pedido feito, pedido lido, pedido saiu para entrega, pedido entregue, avalie seu pedido).
 
-# Estrutura do Projeto
+# 🧬 Estrutura do Projeto
 
 **1.** [Descrição](https://github.com/dzlucs/calibar/wiki/1.-Descri%C3%A7%C3%A3o)    
 **2.** [Diagramas de Atividades](https://github.com/dzlucs/calibar/wiki/2.-Diagrama-de-Atividades)    
